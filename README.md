@@ -1,1 +1,1 @@
-# Bit-coras-Proyecto-Interdisciplinario
+Trabajé en implementar niveles, que se muestren las vidas y los niveles en la pantalla, que cuando pasas todos los carriles vuelvas a la posición inicial (no hay pantalla de "Ganaste") y que cuando te quedás sin vidas además de reiniciar el contador de vidas (Por no haber pantalla de Game Over) también reinicia los niveles (vuelve al nivel 1).
