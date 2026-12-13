@@ -1,1 +1,1 @@
-# Bit-coras-Proyecto-Interdisciplinario
+trabajé en implementar la conexión a la base de datos (me olvidé de poner los highscores en la base de datos), implementé que puedas escribir tu nombre en el menú (el nombre se guarda en la base de datos junto con las estadísticas), implementé un arbol binario para buscar jugadores (por ahora unicamente dice "jugador encontrado" al momento de escribir el mismo nombre).
