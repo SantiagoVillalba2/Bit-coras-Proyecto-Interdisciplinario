@@ -1,1 +1,1 @@
-trabajé en añadir comentarios en el código y prepararme para base de datos
+Trabajé en implementar el ordenamiento por selección y que se muestren las 5 mejores partidas en el menú
