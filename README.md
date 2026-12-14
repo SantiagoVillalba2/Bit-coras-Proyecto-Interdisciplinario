@@ -1,1 +1,1 @@
-# Bit-coras-Proyecto-Interdisciplinario
+Como borré una carpeta del github, no me dejaba hacer los commit y de muy boludo intentando solucionarlo perdí todos los cambios que había hecho, tuve que hacer todo de vuelta pero está todo sin comentar. Mañana lo comentaré todo.
